@@ -1,0 +1,13 @@
+{% extends 'store/base.html' %}
+
+{% block title %}SojayWears | jackets{% endblock %}
+
+{% block content %}
+<h1>jacket Collection</h1>
+
+<div class="jackets">
+    {% for img in images %}
+        <img src="/static/{{ img }}" alt="jacket">
+    {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,25 @@
+{% extends 'store/base.html' %}
+
+{% block title %}SojayWears | Home{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <h1>Welcome to SojayWears</h1>
+    <p>Premium street fashion for bold minds</p>
+    <a href="/products/" class="btn">Shop Now</a>
+    {% for img in images %}
+        <img src="/static/{{ img }}" alt="hero">
+    {% endfor %}
+</div>
+
+<section class="categories">
+    <h2>Featured Categories</h2>
+    <div class="category-grid">
+        <a href="/products/hoodies/">Hoodies </a>
+        <a href="/products/caps/">Caps</a>
+        <a href="/products/jackets/">Jackets</a>
+    </div>
+</section>
+
+
+{% endblock %}

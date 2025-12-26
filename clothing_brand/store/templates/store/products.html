@@ -1,0 +1,14 @@
+{% extends 'store/base.html' %}
+
+{% block title %}SojayWears | Products{% endblock %}
+
+{% block content %}
+<h1>Our Collection</h1>
+<ul>
+    <li><a href="{% url 'caps' %}">Caps</a></li>
+    <li><a href="{% url 'hoodies' %}">Hoodies</a></li>
+    <li><a href="{% url 'shirts' %}">T-Shirts</a></li>
+    <li><a href="{% url 'jackets' %}">Jackets</a></li>
+</ul>
+{% endblock %}
+
